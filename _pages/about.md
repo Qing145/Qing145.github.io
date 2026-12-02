@@ -84,7 +84,6 @@ I am currently a professor at the [School of Artificial Intelligence, Jilin Univ
 - **[arXiv'25]** Jiatong LI†, Weida Wang†, <span style="color: #a39274">**Qinggang Zhang†**</span>, Changmeng Zheng, Junxian Li, Di Zhang, Shufei Zhang, Xiaoyong Wei‡, Qing Li. [Mol-R1: Towards Explicit Long-CoT Reasoning in Molecule Discovery](https://arxiv.org/abs/2508.08401). 
 
 ## Selected Publications:
-- **[AAAI'27]** Luyao Zhuang, Chang Yang, Yujing Zhang, Zijin Hong, Yilin Xiao,  <span style="color: #7A9D96">**Qinggang Zhang‡**</span>, Xinrun Wang‡, Xiao Huang. Agents Should Model Their World: Learning World Mechanics from Experience for Decision Making.
 - **[ACM TOIS]** Yilin Xiao, Chuang Zhou, <span style="color: #7A9D96">**Qinggang Zhang‡**</span>, Su Dong, Shengyuan Chen, Xiao Huang. [LAG: Logic-Augmented Generation from a Cartesian Perspective](https://arxiv.org/abs/2508.05509).
 - **[WSDM'27]** Su Dong, <span style="color: #7A9D96">**Qinggang Zhang‡**</span>, Yilin Xiao, Shengyuan Chen, Chuang Zhou, Xiao Huang. [Use Graph When It Needs: Efficiently and Adaptively Integrating Retrieval-Augmented Generation with Graphs](https://www.arxiv.org/abs/2602.03578).
 - **[NeurIPS'26]** Yantong Zhu, Weining Shi, Keyi Li, Xiaoyan Xie, Yi Chang, <span style="color: #98A7B2">**Qinggang Zhang***</span>, Tianjiao Pu, Ji Qiao, Zhihong Zhang‡. WavCIL: Wavelet Coefficient-Domain Invariant Learning for Dynamic Graph OOD Generalization.
