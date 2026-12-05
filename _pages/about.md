@@ -115,8 +115,8 @@ I am currently a professor at the [School of Artificial Intelligence, Jilin Univ
 
 ## Published (Co-author):
 - **[WSDM'27]** Jiayan Lin, Yujia Liu, Zijin Hong, Zheng Yuan, Yilin Xiao, Hao Chen, **Qinggang Zhang**, Xiao Huang, Feiran Huang. [Are These Modules Worth Their Cost? A Paradigm-Level Accuracy-Cost Analysis of In-context Learning Text-to-SQL](https://arxiv.org/abs/2608.28432).
-- **[IEEE TIP]** Juan Chen, Honglin Yuan, Kaiyan Liao, Wei Zhang, Xiangli Peng, **Qinggang Zhang**, Xinchao Zhao, Yuan Sun. [Dynamic Knowledge-Aware for Streaming View Clustering](https://pubmed.ncbi.nlm.nih.gov/43019262/)
-- **[NeurIPS'26]** Chang Yang, Xinrun Wang‡, Shuxin Li, **Qinggang Zhang**, Huachi Zhou, Zhuoyi Lin, Bo Li, Xiao Huang. Language Models Demand New Computer Science.
+- **[IEEE TIP]** Juan Chen, Honglin Yuan, Kaiyan Liao, Wei Zhang, Xiangli Peng, **Qinggang Zhang**, Xinchao Zhao, Yuan Sun. [Dynamic Knowledge-Aware for Streaming View Clustering](https://pubmed.ncbi.nlm.nih.gov/43019262/).
+- **[NeurIPS'26]** Chang Yang, Xinrun Wang‡, Shuxin Li, **Qinggang Zhang**, Huachi Zhou, Zhuoyi Lin, Bo Li, Xiao Huang. [Language Models Demand New Computer Science](https://neurips.cc/virtual/2026/poster/140076).
 - **[EMNLP'26]** Yujia Liu, Jiayan Lin, Zijin Hong, Zheng Yuan, Shengyuan Chen, Hao Chen, **Qinggang Zhang**, Xiao Huang, Feiran Huang. [Evaluating LLMs on Conversational Text-to-SQL under Chain Ambiguity and Intent Drift](https://arxiv.org/abs/2608.29543).
 - **[EMNLP'26]** Ruxue Shi, Yili Wang, Mengnan Du, **Qinggang Zhang**, Rui Miao, Yixin Liu, Xin Wang. [SAIGuard: Communication-State Simulation for Proactive Defense of LLM Multi-Agent Systems](https://arxiv.org/abs/2606.12474). (Findings)
 - **[KDD'26]** Huachi Zhou, Jiahe Du, Yujing Zhang, Luyao Zhuang, Chang Yang, Zijin Hong, Jiaqi Bai, **Qinggang Zhang**, Kaixiong Zhou, Xiao Huang‡. [ReLU: Refined Chunk Embeddings Learning for Ultra-long SNP Genomic Prediction in Crop Breeding](https://dl.acm.org/doi/10.1145/3770855.3819053).
