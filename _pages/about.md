@@ -82,7 +82,7 @@ I am currently a professor at the [School of Artificial Intelligence, Jilin Univ
 - **[arXiv'25]** <span style="color: #a39274">**Qinggang Zhang†**</span>, Shengyuan Chen†, Yuanchen Bei†, Zheng Yuan, Huachi Zhou, Zijin Hong, Yilin Xiao, Chuang Zhou, Hao Chen, Yi Chang, Xiao Huang‡. [A Survey of Graph Retrieval-Augmented Generation for Customized Large Language Models](https://arxiv.org/abs/2501.13958).
 - **[arXiv'25]** Jiatong LI†, Weida Wang†, <span style="color: #a39274">**Qinggang Zhang†**</span>, Changmeng Zheng, Junxian Li, Di Zhang, Shufei Zhang, Xiaoyong Wei‡, Qing Li. [Mol-R1: Towards Explicit Long-CoT Reasoning in Molecule Discovery](https://arxiv.org/abs/2508.08401). 
 
-## Selected Publications (First Author & Corresponding Author):
+## Selected Publications (First/Corresponding Author):
 - **[ICLR'27]** Chen Chen, Yili Wang, Wenqi Fan, Yongzhe Chen, Zifu Chen, Xin Wang, <span style="color: #7A9D96">**Qinggang Zhang‡**</span>, Yi Chang. [DIVER: Knowledge Theft from GraphRAG System via Structural Diversity-Aware Querying](https://openreview.net/forum?id=4gec4slkyN).
 - **[ICLR'27]** Qichuan Liu, Chenfeng Zheng, Chentao Zhang, Tianke Xiang, Yuxuan Hu,  <span style="color: #7A9D96">**Qinggang Zhang‡**</span>, Zhihong Zhang‡. [Guess First, Correct the Rest: Graph Speculative Retrieval for Multi-hop Reasoning](https://openreview.net/forum?id=VHD7PibsBE).
 - **[IEEE TKDE]** Chang Yang†, Chuang Zhou†, Yilin Xiao†, Su Dong, Luyao Zhuang, Yujing Zhang, Zhu Wang, Zijin Hong, Zheng Yuan, Zhishang Xiang, Shengyuan Chen‡, Huachi Zhou‡, <span style="color: #7A9D96">**Qinggang Zhang‡**</span>, Ninghao Liu, Jinsong Su, Xinrun Wang, Yi Chang, Xiao Huang. [Graph-based Agent Memory: Taxonomy, Techniques, and Applications](https://arxiv.org/abs/2602.05665).
